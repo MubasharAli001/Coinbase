@@ -1,0 +1,90 @@
+*{
+    margin:0;
+   
+}
+.container1st{
+   max-width: 1140px;
+    margin: 0;
+    padding-right: 20px;
+}
+.container1{
+    height: 60px;
+    width: 1350px;
+    border-bottom: 1px solid rgb(168, 159, 159);
+    color: rgb(49, 108, 236);
+    padding-top: 20px;
+    padding-left: 20px;
+    display: flex;
+   justify-content:space-between;
+   align-items: center;
+}
+.mybutton{
+    background-color: rgb(7, 17, 153);
+    color: rgb(247, 245, 245);
+    border-radius: 5px 5px 5px 5px;
+    cursor: pointer;
+    padding-right: 20px;
+
+}
+.container2{
+color: black;
+ cursor: pointer;
+ padding-top: 10px;
+}
+.container3{
+color: black;
+ cursor: pointer;
+  padding-top: 10px;
+}
+.container4{
+color: black;
+ cursor: pointer;
+  padding-top: 10px;
+}
+.container5{
+color: black;
+ cursor: pointer;
+  padding-top: 10px;
+}
+.container6{
+    color: black;
+    cursor: pointer;
+    padding-top: 10px;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 30px;
+}
+.img{
+   
+    padding-left: 50px;
+}
+.mainheading{
+    font-size: 5px;
+}
+.email{
+    font-size: 5px;
+}
+/* next section*/
+.container2nd{
+    background-color: rgb(94, 172, 245)
+    height: 300px;
+    width: 500px;
+}
+.explorecrypto{
+    padding-left: 30px;
+   /* display: flex;
+    justify-content: space-between;*/
+}
+.containerbit{
+    display: flex;
+    justify-content: space-between;
+    height: 150px;
+    width: 150px;
+    border-radius: 10px;
+    background-color: rgb(175, 223, 223);
+}
+
