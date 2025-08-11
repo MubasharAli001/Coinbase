@@ -1,90 +1,509 @@
-*{
-    margin:0;
+  *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;}
+
+        .containertop{
+        
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            display: flex;
+         justify-content:center;}
+
+        .crypto{
+            
+            width: 100%;
+            display: flex;
+            padding-top: 10px;
+            padding-bottom: 15px;
+            padding-right: 15px;
+            border-bottom: 1px solid lightgray; }
+
+        header ul{
+        
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            align-items: center;
+            padding-top: 20px;}
+
+        header ul li{
+            font-size: 16px;
+            color: #050519;
+            font-weight: 600;
+            padding-right: 15px;
+            justify-self: center;
+            cursor: pointer;}
+       
+        .containerlogo{
+            padding: 20px 180px 0 60px;
+            cursor: pointer;  }
+
+        .imglogo{
+            height: 20px;
+            width: 112px;
+            display: flex;
+            justify-content: space-between;}
+
+        .myglobe{
+            background: color #f0f0f0;;
+            border-radius: 50px;
+            border: 0;
+            height: 25px;
+            width: 25px;
+            cursor: pointer; }
+        .myglobediv{
+            align-self: center;
+            border: 0;
+        }
+        .signup1{
+            align-self: center;
+            border: 0;
+            font-size: 17px;
+           border-radius: 25px;
+            height: 40px;
+            width: 88px;
+            margin-left: 20px;
+            cursor: pointer; }
+            
+        .signup2{
+            align-self: center;
+            border: 0;
+            background-color: rgb(35, 110, 248);
+            color: white;
+            font-size: 17px;
+            margin-left: 10px;
+             height: 40px;
+            width: 88px;
+            align-items: center;
+            border-radius: 25px;
+            cursor: pointer; }  
+
+        .firstimg{
+            height: 610px;
+            width: 597px; 
+        }
+
+        .mobileimg{
+            padding: 50px 0 0 80px;
+            display: flex;
+            
+        }
+        .heading{
+            padding-top: 110px;
+          font-size: 60px;
+        }
+        .para{
+            padding-top: 5px;
+           
+           
+        }
+        .Email{
+            font-size: 20px;
+           
+        }
+       .emailbox{
+        width: 350px;
+        height: 40px;
+        border-color: rgb(193, 199, 206);
+        border-radius: 15px;
+        padding: 17px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 18px;
+       }
+       .signupdiv{
+        margin-top:450px;
+        padding:100p 100px 0px 10px;
+       }
+       .singup3{
+       
+        height: 40px;
+        width: 88px;
+        border: 0;
+        border-radius: 25px;
+        background-color: rgb(35, 110, 248);
+        color: white;
+        font-size: 18px;
+        display: flex;
+        justify-self: right;
+       padding: 10px 10px 15px 10px;
+        
+        cursor: pointer;
+       }
+
+       /*Secoond secgtion*/
+
+       .containersecond{
+       background-color: #f5f8ff;
+        padding-top: 70px;
+       height: 600px;
+        width: 1350px;  
+        display: flex; 
+        justify-content:space-between ;
+        }
+        
+        .heading2{
+            font-size: 34px;
+            padding: 150px 0 0 70px;
+            
+        }
+        .para2{
+            padding: 25px 0 0 65px;
+            font-size: 28px;
+        }
+        .seemore{
+            
+            margin:25px 0 0 70px ;
+            height: 60px;
+            width: 200px;
+            border: 0;
+            border-radius: 25px;
+            background-color: rgb(35, 110, 248);
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+        }
+       .imgbitcion{
+        padding: 70px 50px 0 0;
+        cursor: pointer;
+       }
+
+      /*Third section*/ 
+       
+      .containerthird{
+       
+      display: flex;
+      justify-content: space-between;
+      padding-left: 70px;
+      padding-bottom: 150px;
+      }
+      
+      .para3{
+        font-size: 28px;
+        padding:150px 0 10px 0;
+      }
+      .heading3{
+        font-size: 48px;
+        padding: 5px 0 10px 0;
+      }
+      .email2{
+        font-size: 20px;
+        padding: 25px 0 10px 0;
+      }
+      .emailbox2{
+       font-size: 20px;
+        height: 60px;
+        width: 550px;
+        border-radius: 25px;
+        padding: 20px;
+
+      }
+      .singup4{
+        cursor: pointer;
+        border: 0;
+        border-radius: 25px;
+        height: 50px;
+        width: 100px;
+        background-color: rgb(35, 110, 248);
+        color: white;
+        font-size: 18px;
+        align-self:flex-end;
+      }
+     
+      .bitcoin2{
+       
+        padding: 70px 50px 0 0;
+        height: 450px;
+        width: 600px;
+      }
+
+   /*Forth section*/
    
-}
-.container1st{
-   max-width: 1140px;
-    margin: 0;
-    padding-right: 20px;
-}
-.container1{
-    height: 60px;
+   .containerforth{
+    display: flex;
+    justify-content: space-between;
+    height: 296px;
     width: 1350px;
-    border-bottom: 1px solid rgb(168, 159, 159);
-    color: rgb(49, 108, 236);
-    padding-top: 20px;
-    padding-left: 20px;
-    display: flex;
-   justify-content:space-between;
-   align-items: center;
-}
-.mybutton{
-    background-color: rgb(7, 17, 153);
-    color: rgb(247, 245, 245);
-    border-radius: 5px 5px 5px 5px;
-    cursor: pointer;
-    padding-right: 20px;
+    background-color: #1E2025;
+   }
 
-}
-.container2{
-color: black;
- cursor: pointer;
- padding-top: 10px;
-}
-.container3{
-color: black;
- cursor: pointer;
-  padding-top: 10px;
-}
-.container4{
-color: black;
- cursor: pointer;
-  padding-top: 10px;
-}
-.container5{
-color: black;
- cursor: pointer;
-  padding-top: 10px;
-}
-.container6{
-    color: black;
-    cursor: pointer;
-    padding-top: 10px;
-}
-
-.container{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 30px;
-}
-.img{
+   .para5{
+    padding:135px 0 0 70px;
+    color: white;
+    font-size: 34px;
+   }
+   .para6{
+    padding: 135px 200px 15px 0;
+    color: white;
+    font-size: 18px;
+    align-self: center;
    
-    padding-left: 50px;
-}
-.mainheading{
-    font-size: 5px;
-}
-.email{
-    font-size: 5px;
-}
-/* next section*/
-.container2nd{
-    background-color: rgb(94, 172, 245)
-    height: 300px;
-    width: 500px;
-}
-.explorecrypto{
-    padding-left: 30px;
-   /* display: flex;
-    justify-content: space-between;*/
-}
-.containerbit{
+   }
+
+   .img4sec{
+    width: 1350px;
+   }
+   .learnbut{
+    cursor: pointer;
+    font-size: 18px;
+    height: 60px ;
+    width: 150px;
+    border: 0;
+    border-radius: 25px;
+    background-color: #fbfbfc;
+    color: #1E2025;
+   }
+
+   /*Fifth Section*/
+   
+   .containerfifth{
     display: flex;
     justify-content: space-between;
-    height: 150px;
+    padding: 70px 0 0 150px;
+   }
+
+   .dailpadimg{
+    height: 683px;
+    width: 373px;
+    
+   }
+   .coinbasebut{
+    padding:120px  490px 15px 0 ;
+   }
+   .heading5{
+    font-size: 48px;
+    padding-bottom: 15px;
+   }
+   .para7{
+    font-size: 20px;
+    padding-bottom: 20px;
+   }
+   .signnow{
+    height: 60px;
     width: 150px;
-    border-radius: 10px;
-    background-color: rgb(175, 223, 223);
+    border: 0;
+    border-radius: 25px;
+    background-color: rgb(35, 110, 248);
+    color: white;
+    font-size: 18px;
+ }
+ /* Sixth section*/
+ .containersixth{
+    display: flex;
+    justify-content: space-between;
+    padding: 150px 0 0 150px;
+ }
+ .chartimg{
+    height: 683px;
+    width: 373px;
+}
+.advancebut{
+     padding:120px  490px 15px 0 ;
+}
+.containereighth{
+    display: flex;
+    justify-content: space-between;
+    padding: 150px 0 70px 150px;
 }
 
+/* Ninth Section*/
+.containerninth{
+display: flex;
+justify-content: space-between;
+
+}
+.heading9th{
+    padding: 0 0 0 70px;
+    color: black;
+    font-size: 34px;
+}
+.para9th{
+    font-size: 20px;
+    padding:0 0 0 70px;
+}
+.butdiv{
+    padding:0 100px 0 0 ;
+}
+.containercard{
+    
+    display: flex;
+    justify-content: space-between;
+}
+.cardrow4{
+    align-self: center;
+    padding: 30px 0px 70px 0px;
+}
+.cardformat{
+padding: 0 20px 0 20px;
+}
+/*Tenth Section*/
+.containerten{
+    display: flex;
+    justify-content: space-between;
+    height: 200px;
+    width: 1350px;
+    background-color: #EEF0F3;
+}
+.para10th{
+    padding: 10px 0 15px 70px;
+    color: #5B616E;
+    font-size: 20px;
+}
+.heading10th{
+     padding: 70px 0 15px 70px;
+    font-size: 34px;
+}
+.readmorebut{
+    padding: 70px 100px 0 0;
+}
+.containercard10th{
+    display:flex;
+    justify-content: space-between;
+    height: 250px;
+    width: 1350px;
+     background-color: #EEF0F3;
+}
+.blackdollar{
+    padding: 0 0 0 55px;
+}
+.bluebank{
+    padding: 0 0 0 10px;
+}
+.Graybitcoin{
+     padding: 0 70px 0 0px;
+}
+.blackheading{
+    font-size: 28px;
+    padding: 15px 0 0 70px;
+
+}
+.containertext10th{
+    padding: 0 0 0 30px;
+    height: 509px;
+    width: 1350px;
+    background-color: #EEF0F3;
+    display: flex;
+    justify-content: space-between;
+}
+.parablack{
+    padding: 0 0 0 70px;
+    font-size: 16px;
+     color: #5B616E;
+}
+.blueheading{
+ font-size: 28px;
+ padding-right: 20px;
+    
+}
+.parablue{
+   padding-right: 20px;
+    font-size: 16px;
+     color: #5B616E;
+} 
+.Grayheading{
+    font-size: 28px;
+    padding-right: 20px;
+}
+.Grayblue{
+   padding-right: 20px;
+    font-size: 16px;
+     color: #5B616E;  
+}
+/* Elevnth section*/
+.containerEleventh{
+    display: flex;
+    justify-content: space-between;
+}
+.heading11th{
+    font-size: 34px;
+    padding:325px 0 15px 70px;
+}
+.para11th{
+    font-size: 20px;
+    padding:0 0 15px 70px ;
+}
+.publicimg{
+    padding-right: 70px;
+}
+.publicbut{
+     height: 60px;
+    width: 150px;
+    border: 0;
+    border-radius: 25px;
+    background-color: rgb(35, 110, 248);
+    color: white;
+    font-size: 18px;
+   
+
+}
+.pubbutdiv{
+    padding: 0 0 250px 70px;
+}
+/*Twelvth Section*/
+
+.container12th{
+    height: 296px;
+    width: 1350px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #1E2025;
+}
+.heading12th{
+    font-size: 34px;
+    color: white;
+    padding: 100px 0 0 70px
+}
+.but11thdiv{
+    padding: 10px 0 0 0;
+
+}
+.para11th{
+    font-size: 18px;
+    color:black;
+    padding: 15px 0px 15px 70px ;
+}
+
+.but11th{
+    height: 60px;
+    width: 150px;
+    border: 0;
+    border-radius: 25px;
+    background-color: white;
+    color: black;
+    font-size: 18px; 
+}
+
+/* Twelveth Section*/
+
+.container12th{
+  display: flex;
+  justify-content: space-between;
+
+}
+.para12th{
+    padding:100px 70px 16px 0 ;
+     font-size: 20px;
+     color: white;
+}
+/* Last Section*/
+
+.footer{
+    padding: 100px 70px 0 0 ;
+    display: flex;
+    justify-content: space-between;
+}
+.lastsecimg{
+   
+    padding-left: 70px;
+}
+.footer ul{
+    padding:0 20px 100px 0 ;
+    list-style: none;
+}
+
+.licolor{
+    color: #5B616E;
+    
+}
